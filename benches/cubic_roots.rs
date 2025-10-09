@@ -30,7 +30,7 @@ pub fn cubic_roots(c: &mut Criterion) {
         })
     });
 
-    let poly = poly_cool::Cubic::new([1.0, -6.0, 11.0, -100.0]);
+    let poly = polycool::Cubic::new([1.0, -6.0, 11.0, -100.0]);
     group.bench_function("roots_blinn with one root", |b| {
         b.iter(|| black_box(poly).roots_blinn())
     });
