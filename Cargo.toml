@@ -1,5 +1,5 @@
 [package]
-name = "poly-cool"
+name = "polycool"
 version = "0.3.3"
 edition = "2024"
 description = "Polynomial root-finding"

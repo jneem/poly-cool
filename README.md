@@ -1,13 +1,13 @@
-# poly-cool
+# polycool
 
-[![GitHub Actions CI status.](https://img.shields.io/github/actions/workflow/status/jneem/linesweeper/ci.yml?logo=github&label=CI)](https://github.com/jneem/poly-cool/actions)
-[![Latest published version.](https://img.shields.io/crates/v/poly-cool.svg)](https://crates.io/crates/poly-cool)
-[![Documentation build status.](https://img.shields.io/docsrs/poly-cool.svg)](https://docs.rs/poly-cool)
+[![GitHub Actions CI status.](https://img.shields.io/github/actions/workflow/status/jneem/linesweeper/ci.yml?logo=github&label=CI)](https://github.com/jneem/polycool/actions)
+[![Latest published version.](https://img.shields.io/crates/v/polycool.svg)](https://crates.io/crates/polycool)
+[![Documentation build status.](https://img.shields.io/docsrs/polycool.svg)](https://docs.rs/polycool)
 
 A rust crate for numerically finding roots of low-degree polynomials.
 
 ```rust
-use poly_cool::Poly;
+use polycool::Poly;
 
 // The polynomial x^3 - 6x^2 + 11x - 6
 let p = Poly::new([-6.0, 11.0, -6.0, 1.0]);
